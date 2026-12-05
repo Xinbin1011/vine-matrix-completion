@@ -15,7 +15,7 @@ Want to help improve it? [Add the project to Codex and contribute](#add-this-pro
 | --- | --- |
 | [Interactive demo](https://xinbin1011.github.io/vine-matrix-completion/) | Change inputs and inspect the calculation in your browser. Works when the project PC is switched off. |
 | [Read the conference notebook](https://xinbin1011.github.io/vine-matrix-completion/notebook.html) · [notebook source](notebooks/GIRO_2026_matrix_completion.ipynb) | Follow the workflow, function map and all four missing-correlation calculations using the Python package. |
-| [Current GIRO 2026 slides · D35 (4 Nov 2026)](docs/resources/GIRO_2026_Matrix_Completion_D35_2026-11-04.pdf) | Main presentation version. |
+| [Final GIRO 2026 slides](docs/resources/GIRO_2026_Matrix_Completion_Final.pdf) | Xinbin Xu’s three matrix-completion slides (10–12 in the conference deck). |
 | [Slide archive](SLIDES_ARCHIVE.md) | Alternative slide layouts and earlier versions, kept for reference. |
 | [Local Python demo](https://xinbin1011.github.io/vine-matrix-completion/resources/local-python-demo.zip) | Download, extract and follow START_HERE.txt for the local-server alternative. |
 | [Previous release · 3 November 2026](https://xinbin1011.github.io/vine-matrix-completion/versions/2026-11-04-before-greedy-rule-clarification/) · [previous notebook](https://xinbin1011.github.io/vine-matrix-completion/versions/2026-11-04-before-greedy-rule-clarification/notebook.html) | Preserved before the greedy-rule clarification. |

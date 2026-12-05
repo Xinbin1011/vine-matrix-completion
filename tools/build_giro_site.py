@@ -19,11 +19,12 @@ SITE.mkdir(exist_ok=True)
 
 UI_ASSETS = ("styles.css", "explorer.css", "inputs.js", "simple-equations.js", "vine-editor.js")
 SLIDES = (
-    ("GIRO_2026_Matrix_Completion_D35_2026-11-04.pdf", "D35 slides · 4 Nov 2026"),
-    ("GIRO_2026_Matrix_Completion_D35_with_construction_2026-11-04.pdf", "D35 with construction · 4 Nov 2026"),
-    ("GIRO_2026_Matrix_Completion_D35_reveal_2026-11-04.pdf", "D35 reveal · 4 Nov 2026"),
+    ("GIRO_2026_Matrix_Completion_Final.pdf", "Final GIRO 2026 slides"),
 )
 EARLIER_SLIDES = (
+    ("GIRO_2026_Matrix_Completion_D35_2026-11-04.pdf", "D35 slides (earlier) · 4 Nov 2026"),
+    ("GIRO_2026_Matrix_Completion_D35_with_construction_2026-11-04.pdf", "D35 with construction · 4 Nov 2026"),
+    ("GIRO_2026_Matrix_Completion_D35_reveal_2026-11-04.pdf", "D35 reveal · 4 Nov 2026"),
     ("GIRO_2026_Matrix_Completion_Graph_D17_2026-11-01.pdf", "D17 graph slides (earlier) · 1 Nov 2026"),
     ("GIRO_2026_Matrix_Completion_Matrix_D17_2026-11-01.pdf", "D17 matrix slides (earlier) · 1 Nov 2026"),
 )
@@ -98,7 +99,7 @@ summary = summary.replace('The local browser preview uses the Python package.',
 summary = summary.replace('the unchanged research [notebook]', 'the conference [notebook]')
 summary = summary.replace('Validation and this unpublished local presentation use Codex assistance.',
                           'Browser presentation and additional validation used Codex assistance.')
-summary += "\n\nCurrent and earlier slides (4 November 2026): " + " · ".join(
+summary += "\n\nFinal and earlier GIRO 2026 slides: " + " · ".join(
     f"[{label}]({filename})" for filename, label in SLIDES + EARLIER_SLIDES
 ) + ". The [earlier D10 slides](GIRO_2026_D10_slides.pdf) remain available.\n"
 (SITE / "resources/technical-summary.md").write_text(summary, encoding="utf-8")
@@ -143,7 +144,7 @@ with zipfile.ZipFile(SITE / "resources/local-python-demo.zip", "w", zipfile.ZIP_
         "\nWorked notebook:\n"
         "Open vine-matrix-completion/notebooks/GIRO_2026_matrix_completion.ipynb in Jupyter.\n"
         'From vine-matrix-completion run: python -m pip install -e ".[plot]"\n'
-        "Its example data, current D35 slides, earlier D17 graph/matrix slides and D10 slides are included. The older notebook is saved alongside it.\n"
+        "Its example data, the final GIRO slides and earlier D35, D17 and D10 slides are included. The older notebook is saved alongside it.\n"
         "For the full repository and developer resources use https://github.com/Xinbin1011/vine-matrix-completion\n"
     )
     archive.writestr("START_HERE.txt", start_here + notebook_instructions)
