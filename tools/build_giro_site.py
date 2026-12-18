@@ -64,6 +64,12 @@ if any(text in page for text in ('Local Python calculation', 'sent to the local 
     raise RuntimeError('Local-only runtime wording remains in the public page; review the build mapping.')
 page = page.replace('This explorer covers the matrix-completion part of the team’s work for GIRO 2026.',
                     'This explorer covers the matrix-completion part of the team’s work for GIRO 2026. The first visit downloads the browser Python runtime; later calculations run locally in your browser.')
+demo_links = (
+    '<p><a class="text-link" href="https://xinbin1011.github.io/vine-copulas/">Demos home</a> · '
+    '<a class="text-link" href="https://xinbin1011.github.io/vine-model-dependence/">Harrison’s Z demo</a></p>'
+)
+page = re.sub(r'( +<p class="team-credit">[^<]+</p>)',
+              lambda match: f"{match[1]}\n        {demo_links}", page, count=1)
 resource_links = '<a href="notebook.html">Read the notebook ↗</a>'
 for filename, label in SLIDES + EARLIER_SLIDES:
     if not (SITE / "resources" / filename).is_file():
